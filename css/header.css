@@ -1,0 +1,294 @@
+/* 1. TOP BAR */
+.header__topbar {
+  background-color: #081225;
+  padding: 10px 0;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.header__topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header__info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header__info-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.header__socials {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header__social-link img {
+  width: 14px;
+  height: 14px;
+  transition: opacity 0.3s ease;
+}
+
+.header__social-link:hover img {
+  opacity: 0.7;
+}
+
+/* 2. NAVIGATION */
+.header {
+  position: relative;
+  z-index: 100;
+}
+
+.header__nav {
+  position: relative;
+  z-index: 100;
+  background-color: #ffffff;
+  padding: 20px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.header__nav-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* logo */
+.header__logo {
+  position: relative;
+  z-index: 3;
+  flex-shrink: 0;
+}
+
+.header__logo img {
+  height: 40px;
+}
+
+/* checkbox + hamburger */
+.header__menu-toggle {
+  display: none;
+}
+
+.header__menu-btn {
+  display: none;
+}
+
+/* panel desktop */
+.header__nav-panel {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 40px;
+  margin-left: 48px;
+}
+
+/* menu desktop: căn giữa toàn vùng còn lại */
+.header__menu {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  white-space: nowrap;
+}
+
+.header__menu-link {
+  text-decoration: none;
+  color: var(--dark-color);
+  font-weight: 600;
+  font-size: 15px;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.header__menu-link:hover,
+.header__menu-link--active {
+  color: var(--primary-color);
+  border-bottom-color: var(--primary-color);
+}
+
+/* actions desktop */
+.header__actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header__link-login {
+  text-decoration: none;
+  color: var(--dark-color);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.header__btn-signup {
+  padding: 10px 24px;
+}
+
+/* TABLET + MOBILE */
+@media (max-width: 991px) {
+  /* ẩn topbar */
+  .header__topbar {
+    display: none;
+  }
+
+  .header__nav {
+    padding: 16px 0;
+  }
+
+  .header__nav-inner {
+    justify-content: space-between;
+  }
+
+  .header__logo img {
+    height: 34px;
+  }
+
+  /* hiện hamburger */
+  .header__menu-btn {
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(7, 28, 31, 0.12);
+    border-radius: 8px;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    background: #ffffff;
+    z-index: 102;
+    flex-shrink: 0;
+  }
+
+  .header__menu-btn span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: var(--dark-color);
+    border-radius: 999px;
+    transition: 0.3s ease;
+  }
+
+  /* panel xổ xuống */
+  .header__nav-panel {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 16px;
+    right: 16px;
+    margin-left: 0;
+    min-height: auto;
+    display: block;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+    padding: 18px 16px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.3s ease;
+    z-index: 101;
+  }
+
+  .header__menu-toggle:checked ~ .header__nav-panel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  /* hamburger -> X */
+  .header__menu-toggle:checked + .header__menu-btn span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .header__menu-toggle:checked + .header__menu-btn span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .header__menu-toggle:checked + .header__menu-btn span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* menu mobile */
+  .header__menu {
+    position: static;
+    transform: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    white-space: normal;
+  }
+
+  .header__menu-link {
+    display: block;
+    padding: 8px 0;
+    border-bottom: none;
+    font-size: 15px;
+  }
+
+  /* actions mobile */
+  .header__actions {
+    margin-top: 16px;
+    margin-left: 0;
+    padding-top: 16px;
+    border-top: 1px solid rgba(7, 28, 31, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .header__link-login {
+    text-align: center;
+    padding: 10px 0;
+    font-size: 15px;
+  }
+
+  .header__btn-signup {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 18px;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 575px) {
+  .header__nav {
+    padding: 14px 0;
+  }
+
+  .header__logo img {
+    height: 30px;
+  }
+
+  .header__menu-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .header__nav-panel {
+    left: 12px;
+    right: 12px;
+    top: calc(100% + 10px);
+    padding: 16px 14px;
+  }
+}

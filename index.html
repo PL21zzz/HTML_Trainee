@@ -1,0 +1,1223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Trainee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/footer.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__topbar">
+        <div class="container container--main header__topbar-inner">
+          <div class="header__info">
+            <span class="header__info-item">
+              <img
+                src="./assets/icons/email.svg"
+                alt="Email Icon"
+                class="header__info-icon"
+              />
+              info@webmail.com
+            </span>
+            <span class="header__info-item">
+              <img
+                src="./assets/icons/location.svg"
+                alt="Location Icon"
+                class="header__info-icon"
+              />
+              547 ns tower St. anglo City, USA
+            </span>
+          </div>
+          <div class="header__socials">
+            <a href="#" class="header__social-link"
+              ><img src="./assets/icons/facebook.svg" alt="Facebook"
+            /></a>
+            <a href="#" class="header__social-link"
+              ><img src="./assets/icons/twitter.svg" alt="Twitter"
+            /></a>
+            <a href="#" class="header__social-link"
+              ><img src="./assets/icons/instagram.svg" alt="Instagram"
+            /></a>
+            <a href="#" class="header__social-link"
+              ><img src="./assets/icons/youtube.svg" alt="Youtube"
+            /></a>
+            <a href="#" class="header__social-link"
+              ><img src="./assets/icons/pinterest.svg" alt="Pinterest"
+            /></a>
+          </div>
+        </div>
+      </div>
+
+      <nav class="header__nav">
+        <div class="container container--main header__nav-inner">
+          <a href="#" class="header__logo">
+            <img src="./assets/images/logo.png" alt="Reanty Logo" />
+          </a>
+
+          <input
+            type="checkbox"
+            id="header-menu-toggle"
+            class="header__menu-toggle"
+          />
+
+          <label
+            for="header-menu-toggle"
+            class="header__menu-btn"
+            aria-label="Open menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <!-- menu + actions -->
+          <div class="header__nav-panel">
+            <ul class="header__menu">
+              <li class="header__menu-item">
+                <a href="#" class="header__menu-link header__menu-link--active"
+                  >Home</a
+                >
+              </li>
+              <li class="header__menu-item">
+                <a href="#" class="header__menu-link">About</a>
+              </li>
+              <li class="header__menu-item">
+                <a href="#" class="header__menu-link">Feature</a>
+              </li>
+              <li class="header__menu-item">
+                <a href="#" class="header__menu-link">Market</a>
+              </li>
+              <li class="header__menu-item">
+                <a href="#" class="header__menu-link">Services</a>
+              </li>
+              <li class="header__menu-item">
+                <a href="#" class="header__menu-link">Contact</a>
+              </li>
+            </ul>
+
+            <div class="header__actions">
+              <a href="#" class="header__link-login">Log In</a>
+              <a href="#" class="c-btn header__btn-signup">Sign Up</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- 1. HERO BANNER -->
+      <section class="sec-hero">
+        <div class="container container--main sec-hero__inner">
+          <!-- Left component -->
+          <div class="sec-hero__content">
+            <div class="sec-hero__heading-wrap">
+              <h1 class="sec-hero__title">
+                Find the best Real <br />
+                Estate on your <br />
+                country<span class="sec-hero__title-dot">.</span>
+              </h1>
+
+              <img
+                src="./assets/images/arrow-curve.png"
+                alt=""
+                class="sec-hero__decor-arrow"
+              />
+            </div>
+
+            <p class="sec-hero__desc">
+              With over 1 million homes for sale available on the website,
+              Renting can match you with a house.
+            </p>
+
+            <a href="#" class="c-btn sec-hero__btn"> Start membership > </a>
+
+            <div class="c-step-tabs c-step-tabs--hero">
+              <input type="radio" name="hero-tabs" id="hero-tab-1" checked />
+              <input type="radio" name="hero-tabs" id="hero-tab-2" />
+              <input type="radio" name="hero-tabs" id="hero-tab-3" />
+
+              <div class="c-step-tabs__inner">
+                <div class="c-step-tabs__houses">
+                  <label
+                    for="hero-tab-1"
+                    class="c-step-tabs__item c-step-tabs__item--1"
+                    >HOUSE 1</label
+                  >
+                  <label
+                    for="hero-tab-2"
+                    class="c-step-tabs__item c-step-tabs__item--2"
+                    >HOUSE 2</label
+                  >
+                  <label
+                    for="hero-tab-3"
+                    class="c-step-tabs__item c-step-tabs__item--3"
+                    >HOUSE 3</label
+                  >
+                </div>
+
+                <div class="c-step-tabs__numbers">
+                  <span class="c-step-tabs__line"></span>
+                  <label
+                    for="hero-tab-1"
+                    class="c-step-tabs__num c-step-tabs__num--1"
+                    >1</label
+                  >
+                  <label
+                    for="hero-tab-2"
+                    class="c-step-tabs__num c-step-tabs__num--2"
+                    >2</label
+                  >
+                  <label
+                    for="hero-tab-3"
+                    class="c-step-tabs__num c-step-tabs__num--3"
+                    >3</label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right component -->
+          <div class="sec-hero__media">
+            <div class="sec-hero__image-wrapper">
+              <div class="sec-hero__custom-bg"></div>
+
+              <div class="c-badge-stat sec-hero__badge-revenue">
+                <div class="c-badge-stat__icon">
+                  <img src="./assets/images/stat.png" alt="" />
+                </div>
+                <div class="c-badge-stat__info">
+                  <span class="c-badge-stat__value">$7454.21</span>
+                  <span class="c-badge-stat__label">Revenue</span>
+                </div>
+              </div>
+
+              <a href="#" class="sec-hero__btn-play">
+                <span>How it works</span>
+                <div class="sec-hero__play-icon-box">
+                  <img src="./assets/icons/play.svg" alt="" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 2. SHOWCASE SECTION -->
+      <section class="sec-showcase">
+        <div class="container container--page">
+          <!-- Guides -->
+          <div class="sec-showcase__guides">
+            <div class="c-section-heading c-section-heading--center">
+              <h2 class="c-section-heading__title">
+                Commercial Real Estate <br />
+                And Office
+              </h2>
+              <p class="c-section-heading__desc">
+                Work with Reanting brokers who help you to get<br />
+                started with smart tools to.
+              </p>
+            </div>
+
+            <div class="sec-showcase__guides-list c-guide-switch">
+              <input type="radio" name="guide-switch" id="guide-1" checked />
+              <input type="radio" name="guide-switch" id="guide-2" />
+              <input type="radio" name="guide-switch" id="guide-3" />
+
+              <label for="guide-1" class="c-guide-card">
+                <div class="c-guide-card__icon">
+                  <img
+                    src="./assets/icons/showcase/buyer.svg"
+                    alt="Buyer Guides"
+                  />
+                </div>
+                <h3 class="c-guide-card__title">Buyer Guides</h3>
+                <p class="c-guide-card__desc">
+                  Nurture valuable leads into customers, and turn one-time.
+                </p>
+              </label>
+
+              <label for="guide-2" class="c-guide-card">
+                <div class="c-guide-card__icon">
+                  <img
+                    src="./assets/icons/services/duty.svg"
+                    alt="Renter Guides"
+                  />
+                </div>
+                <h3 class="c-guide-card__title">Renter Guides</h3>
+                <p class="c-guide-card__desc">
+                  Build brand awareness on the top social media networks.
+                </p>
+              </label>
+
+              <label for="guide-3" class="c-guide-card">
+                <div class="c-guide-card__icon">
+                  <img
+                    src="./assets/icons/showcase/seller.svg"
+                    alt="Seller Guides"
+                  />
+                </div>
+                <h3 class="c-guide-card__title">Seller Guides</h3>
+                <p class="c-guide-card__desc">
+                  Get professionally-written content that attracts qualified.
+                </p>
+              </label>
+            </div>
+          </div>
+
+          <!-- Living -->
+          <div class="sec-showcase__living l-split l-split--content">
+            <div class="sec-showcase__living-media">
+              <div
+                class="sec-showcase__living-shape sec-showcase__living-shape--back"
+              ></div>
+              <div
+                class="sec-showcase__living-shape sec-showcase__living-shape--front"
+              ></div>
+
+              <div class="sec-showcase__living-badge">
+                <div class="sec-showcase__living-badge-star">
+                  <img src="./assets/icons/showcase/star.svg" alt="Star" />
+                </div>
+                <span>5 Star Rating</span>
+              </div>
+            </div>
+
+            <div class="sec-showcase__living-content">
+              <div class="c-section-heading c-section-heading--left">
+                <h2 class="c-section-heading__title">
+                  Dream Living Spaces <br />
+                  Setting New Build
+                </h2>
+                <p class="c-section-heading__desc">
+                  SeaView Villa is a vibrant hill that has more than 75 popular
+                  categories and over 300 creators.
+                </p>
+              </div>
+
+              <div class="sec-showcase__feature-list c-feature-switch">
+                <input type="radio" name="feature-switch" id="feature-1" />
+                <input
+                  type="radio"
+                  name="feature-switch"
+                  id="feature-2"
+                  checked
+                />
+                <input type="radio" name="feature-switch" id="feature-3" />
+
+                <label for="feature-1" class="c-feature-item">
+                  <div class="c-feature-item__icon">
+                    <img
+                      src="./assets/icons/showcase/home-outline.svg"
+                      alt=""
+                    />
+                  </div>
+                  <div class="c-feature-item__body">
+                    <h3 class="c-feature-item__title">The perfect Residency</h3>
+                    <p class="c-feature-item__desc">
+                      Take a deep dive and browse origin neighborhood photos.
+                    </p>
+                  </div>
+                </label>
+
+                <label for="feature-2" class="c-feature-item">
+                  <div class="c-feature-item__icon">
+                    <img
+                      src="./assets/icons/showcase/user-outline.svg"
+                      alt=""
+                    />
+                  </div>
+                  <div class="c-feature-item__body">
+                    <h3 class="c-feature-item__title">
+                      Global Architect Experts
+                    </h3>
+                    <p class="c-feature-item__desc">
+                      Take a deep dive and browse origin neighborhood photos.
+                    </p>
+                  </div>
+                </label>
+
+                <label for="feature-3" class="c-feature-item">
+                  <div class="c-feature-item__icon">
+                    <img
+                      src="./assets/icons/showcase/globe-outline.svg"
+                      alt=""
+                    />
+                  </div>
+                  <div class="c-feature-item__body">
+                    <h3 class="c-feature-item__title">
+                      Built-in a storage capable
+                    </h3>
+                    <p class="c-feature-item__desc">
+                      Take a deep dive and browse origin neighborhood photos.
+                    </p>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Property -->
+          <div class="sec-showcase__property l-split l-split--content">
+            <div class="sec-showcase__property-content">
+              <div class="sec-showcase__property-label">
+                <img src="./assets/icons/showcase/home-small.svg" alt="" />
+                <span>About home</span>
+              </div>
+
+              <div class="c-section-heading c-section-heading--left">
+                <h2 class="c-section-heading__title">Today Sells Properties</h2>
+                <p class="c-section-heading__desc">
+                  SeaView Villa is a venture hill that has more than 75 popular
+                  categories and more than 300 creators.
+                </p>
+              </div>
+
+              <ul class="sec-showcase__property-list">
+                <li>Live Music concert at Newwork</li>
+                <li>Our best boat Tour is just for you</li>
+                <li>Live Music concert at Newwork</li>
+                <li>Our best boat Tour is just for you</li>
+                <li>Live Music concert at Newwork</li>
+              </ul>
+
+              <div class="c-step-tabs c-step-tabs--property">
+                <input
+                  type="radio"
+                  name="property-tabs"
+                  id="property-tab-1"
+                  checked
+                />
+                <input type="radio" name="property-tabs" id="property-tab-2" />
+                <input type="radio" name="property-tabs" id="property-tab-3" />
+
+                <div class="c-step-tabs__inner">
+                  <div class="c-step-tabs__houses">
+                    <label
+                      for="property-tab-1"
+                      class="c-step-tabs__item c-step-tabs__item--1"
+                      >HOUSE 1</label
+                    >
+                    <label
+                      for="property-tab-2"
+                      class="c-step-tabs__item c-step-tabs__item--2"
+                      >HOUSE 2</label
+                    >
+                    <label
+                      for="property-tab-3"
+                      class="c-step-tabs__item c-step-tabs__item--3"
+                      >HOUSE 3</label
+                    >
+                  </div>
+
+                  <div class="c-step-tabs__numbers">
+                    <span class="c-step-tabs__line"></span>
+                    <label
+                      for="property-tab-1"
+                      class="c-step-tabs__num c-step-tabs__num--1"
+                      >1</label
+                    >
+                    <label
+                      for="property-tab-2"
+                      class="c-step-tabs__num c-step-tabs__num--2"
+                      >2</label
+                    >
+                    <label
+                      for="property-tab-3"
+                      class="c-step-tabs__num c-step-tabs__num--3"
+                      >3</label
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sec-showcase__property-gallery">
+              <div
+                class="sec-showcase__property-box sec-showcase__property-box--large"
+              ></div>
+              <div class="sec-showcase__property-box"></div>
+              <div class="sec-showcase__property-box"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 3. SERVICES SECTION -->
+      <section class="sec-services">
+        <div class="container container--page">
+          <div
+            class="c-section-heading c-section-heading--center sec-services__heading"
+          >
+            <h2 class="c-section-heading__title">Services provide for you</h2>
+            <p class="c-section-heading__desc">
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration.
+            </p>
+          </div>
+
+          <div class="sec-services__grid c-service-switch">
+            <input type="radio" name="service-switch" id="service-1" />
+            <input type="radio" name="service-switch" id="service-2" />
+            <input type="radio" name="service-switch" id="service-3" />
+            <input type="radio" name="service-switch" id="service-4" checked />
+            <input type="radio" name="service-switch" id="service-5" />
+            <input type="radio" name="service-switch" id="service-6" />
+
+            <label for="service-1" class="c-service-card">
+              <div class="c-service-card__icon">
+                <img
+                  src="./assets/icons/services/bedroom.svg"
+                  alt="Bed Rooms"
+                />
+              </div>
+              <h3 class="c-service-card__title">Bed Rooms</h3>
+              <p class="c-service-card__desc">
+                Desktop publishing software like aldus page maker including
+              </p>
+              <a href="#" class="c-service-card__link">
+                Learn more
+                <span class="c-service-card__arrow">→</span>
+              </a>
+            </label>
+
+            <label for="service-2" class="c-service-card">
+              <div class="c-service-card__icon">
+                <img
+                  src="./assets/icons/services/pool.svg"
+                  alt="Swimming pool"
+                />
+              </div>
+              <h3 class="c-service-card__title">Swimming pool</h3>
+              <p class="c-service-card__desc">
+                React creative agency amet, consec tetur adipiscing elit.
+              </p>
+              <a href="#" class="c-service-card__link">
+                Learn more
+                <span class="c-service-card__arrow">→</span>
+              </a>
+            </label>
+
+            <label for="service-3" class="c-service-card">
+              <div class="c-service-card__icon">
+                <img
+                  src="./assets/icons/services/copywriting.svg"
+                  alt="Copywriting content"
+                />
+              </div>
+              <h3 class="c-service-card__title">Copywriting content</h3>
+              <p class="c-service-card__desc">
+                The standard chunk of used since the 1500s is reproduced
+              </p>
+              <a href="#" class="c-service-card__link">
+                Learn more
+                <span class="c-service-card__arrow">→</span>
+              </a>
+            </label>
+
+            <label for="service-4" class="c-service-card">
+              <div class="c-service-card__icon">
+                <img
+                  src="./assets/icons/services/smart-home.svg"
+                  alt="Smart Home"
+                />
+              </div>
+              <h3 class="c-service-card__title">Smart Home</h3>
+              <p class="c-service-card__desc">
+                The standard chunk of used since the 1500s is reproduced
+              </p>
+              <a href="#" class="c-service-card__link">
+                Learn more
+                <span class="c-service-card__arrow">→</span>
+              </a>
+            </label>
+
+            <label for="service-5" class="c-service-card">
+              <div class="c-service-card__icon">
+                <img
+                  src="./assets/icons/services/library.svg"
+                  alt="Library area"
+                />
+              </div>
+              <h3 class="c-service-card__title">Library area</h3>
+              <p class="c-service-card__desc">
+                Desktop publishing software like aldus page maker including
+              </p>
+              <a href="#" class="c-service-card__link">
+                Learn more
+                <span class="c-service-card__arrow">→</span>
+              </a>
+            </label>
+
+            <label for="service-6" class="c-service-card">
+              <div class="c-service-card__icon">
+                <img
+                  src="./assets/icons/services/duty.svg"
+                  alt="Responsive Duity"
+                />
+              </div>
+              <h3 class="c-service-card__title">Responsive Duity</h3>
+              <p class="c-service-card__desc">
+                React creative agency amet, consec tetur adipiscing elit.
+              </p>
+              <a href="#" class="c-service-card__link">
+                Learn more
+                <span class="c-service-card__arrow">→</span>
+              </a>
+            </label>
+          </div>
+        </div>
+      </section>
+      <!-- 4. FEATURED SECTION -->
+      <section class="sec-featured">
+        <div class="container container--page">
+          <div class="sec-featured__top">
+            <div
+              class="c-section-heading c-section-heading--left sec-featured__heading"
+            >
+              <h2 class="c-section-heading__title">Featured Property</h2>
+              <p class="c-section-heading__desc">
+                Find your suitable house here and stay safe and relaxe with
+                pleasure
+              </p>
+            </div>
+
+            <div class="c-filter-tabs">
+              <button
+                class="c-filter-tabs__item c-filter-tabs__item--active"
+                type="button"
+              >
+                Appartment
+              </button>
+              <button class="c-filter-tabs__item" type="button">Vila</button>
+              <button class="c-filter-tabs__item" type="button">Land</button>
+            </div>
+          </div>
+
+          <div class="sec-featured__grid">
+            <article class="c-property-card c-property-card--active">
+              <div class="c-property-card__media"></div>
+
+              <div class="c-property-card__content">
+                <h3 class="c-property-card__title">The Stokes Appartment</h3>
+                <p class="c-property-card__location">
+                  <img
+                    src="./assets/icons/location-pin.svg"
+                    alt="Location"
+                    class="c-property-card__location-icon"
+                  />
+                  Cleveland, United States
+                </p>
+
+                <div class="c-property-card__bottom">
+                  <span class="c-property-card__price">$2,32,120</span>
+                  <a
+                    href="#"
+                    class="c-property-card__arrow c-property-card__arrow--active"
+                    >→</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="c-property-card">
+              <div class="c-property-card__media"></div>
+
+              <div class="c-property-card__content">
+                <h3 class="c-property-card__title">The Stokes Appartment</h3>
+                <p class="c-property-card__location">
+                  <img
+                    src="./assets/icons/location-pin.svg"
+                    alt="Location"
+                    class="c-property-card__location-icon"
+                  />
+                  Cleveland, United States
+                </p>
+
+                <div class="c-property-card__bottom">
+                  <span class="c-property-card__price">$2,32,120</span>
+                  <a href="#" class="c-property-card__arrow">→</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-property-card">
+              <div class="c-property-card__media"></div>
+
+              <div class="c-property-card__content">
+                <h3 class="c-property-card__title">The Stokes Appartment</h3>
+                <p class="c-property-card__location">
+                  <img
+                    src="./assets/icons/location-pin.svg"
+                    alt="Location"
+                    class="c-property-card__location-icon"
+                  />
+                  Cleveland, United States
+                </p>
+
+                <div class="c-property-card__bottom">
+                  <span class="c-property-card__price">$2,32,120</span>
+                  <a href="#" class="c-property-card__arrow">→</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="sec-featured__actions">
+            <a href="#" class="c-btn c-btn--outline sec-featured__btn"
+              >Explore Property</a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- 5. HIGHLIGHT PROPERTY SECTION -->
+      <section class="sec-highlight-property">
+        <div class="sec-highlight-property__media">
+          <div class="container container--page sec-highlight-property__inner">
+            <article class="c-highlight-card">
+              <div class="c-highlight-card__thumb">
+                <img
+                  src="./assets/images/highlight-thumb.jpg"
+                  alt="Property thumbnail"
+                />
+                <span class="c-highlight-card__thumb-icon">
+                  <img src="./assets/icons/money.svg" alt="Money" />
+                </span>
+              </div>
+
+              <div class="c-highlight-card__body">
+                <h3 class="c-highlight-card__price">$4,000</h3>
+                <p class="c-highlight-card__address">242 Metric way</p>
+
+                <div class="c-highlight-card__meta">
+                  <div class="c-highlight-card__meta-item">
+                    <span class="c-highlight-card__meta-icon">
+                      <img src="./assets/icons/highlight/bed.svg" alt="Beds" />
+                    </span>
+                    <span>2</span>
+                  </div>
+
+                  <div class="c-highlight-card__meta-item">
+                    <span class="c-highlight-card__meta-icon">
+                      <img
+                        src="./assets/icons/highlight/bath.svg"
+                        alt="Baths"
+                      />
+                    </span>
+                    <span>2</span>
+                  </div>
+
+                  <div class="c-highlight-card__meta-item">
+                    <span class="c-highlight-card__meta-icon">
+                      <img src="./assets/icons/highlight/area.svg" alt="Area" />
+                    </span>
+                    <span>500sqf</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <div class="c-unit-badge">
+              <span class="c-unit-badge__label">UNIT NO.</span>
+              <span class="c-unit-badge__value">9A</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 6. BOTTOM SHOWCASE SECTION -->
+      <section class="sec-bottom-showcase">
+        <div class="container container--page">
+          <!-- TESTIMONIAL -->
+          <section class="sec-testimonial">
+            <div
+              class="c-section-heading c-section-heading--center sec-testimonial__heading"
+            >
+              <h2 class="c-section-heading__title">
+                What our customers are saying
+              </h2>
+              <p class="c-section-heading__desc">
+                We make sure you have a fine distance with the sickness. We make
+                you never lose hope.
+              </p>
+            </div>
+
+            <div class="sec-testimonial__slider c-testimonial-slider">
+              <input
+                type="radio"
+                name="testimonial-slider"
+                id="testimonial-1"
+                checked
+              />
+              <input
+                type="radio"
+                name="testimonial-slider"
+                id="testimonial-2"
+              />
+
+              <div class="c-testimonial-slider__viewport">
+                <div class="c-testimonial-slider__track">
+                  <!-- Slide 1 -->
+                  <article class="c-testimonial-slide">
+                    <div class="c-testimonial-slide__content">
+                      <label
+                        for="testimonial-2"
+                        class="c-circle-btn c-circle-btn--outline c-testimonial-slide__nav c-testimonial-slide__nav--prev"
+                      >
+                        ←
+                      </label>
+
+                      <div class="sec-testimonial__media">
+                        <div
+                          class="sec-testimonial__shape sec-testimonial__shape--back"
+                        ></div>
+                        <div
+                          class="sec-testimonial__shape sec-testimonial__shape--front"
+                        ></div>
+                      </div>
+
+                      <div class="sec-testimonial__info">
+                        <div class="sec-testimonial__quote">“</div>
+
+                        <p class="sec-testimonial__text">
+                          We make sure you have a fine distance with the
+                          sickness. We make you never lose hope. We make sure
+                          you have with the sickness.
+                        </p>
+
+                        <div class="sec-testimonial__stars">
+                          <img src="./assets/icons/star.svg" alt="star" />
+                          <img src="./assets/icons/star.svg" alt="star" />
+                          <img src="./assets/icons/star.svg" alt="star" />
+                          <img src="./assets/icons/star.svg" alt="star" />
+                          <img src="./assets/icons/star.svg" alt="star" />
+                        </div>
+
+                        <h3 class="sec-testimonial__name">Yunus Seyhan</h3>
+                        <p class="sec-testimonial__role">
+                          Postgraduate Student
+                        </p>
+                      </div>
+
+                      <label
+                        for="testimonial-2"
+                        class="c-circle-btn c-circle-btn--filled c-testimonial-slide__nav c-testimonial-slide__nav--next"
+                      >
+                        →
+                      </label>
+                    </div>
+                  </article>
+
+                  <!-- Slide 2 -->
+                  <article class="c-testimonial-slide">
+                    <div class="c-testimonial-slide__content">
+                      <label
+                        for="testimonial-1"
+                        class="c-circle-btn c-circle-btn--outline c-testimonial-slide__nav c-testimonial-slide__nav--prev"
+                      >
+                        ←
+                      </label>
+
+                      <div class="sec-testimonial__media">
+                        <div
+                          class="sec-testimonial__shape sec-testimonial__shape--back"
+                        ></div>
+                        <div
+                          class="sec-testimonial__shape sec-testimonial__shape--front"
+                        ></div>
+                      </div>
+
+                      <div class="sec-testimonial__info">
+                        <div class="sec-testimonial__quote">“</div>
+
+                        <p class="sec-testimonial__text">
+                          We make sure you have a fine distance with the
+                          sickness. We make you never lose hope. We make sure
+                          you have with the sickness.
+                        </p>
+
+                        <div class="sec-testimonial__stars">
+                          <img src="./assets/icons/star.svg" alt="star" />
+                          <img src="./assets/icons/star.svg" alt="star" />
+                          <img src="./assets/icons/star.svg" alt="star" />
+                          <img src="./assets/icons/star.svg" alt="star" />
+                          <img src="./assets/icons/star.svg" alt="star" />
+                        </div>
+
+                        <h3 class="sec-testimonial__name">Yunus Seyhan</h3>
+                        <p class="sec-testimonial__role">
+                          Postgraduate Student
+                        </p>
+                      </div>
+
+                      <label
+                        for="testimonial-1"
+                        class="c-circle-btn c-circle-btn--filled c-testimonial-slide__nav c-testimonial-slide__nav--next"
+                      >
+                        →
+                      </label>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PROJECTS -->
+          <section class="sec-projects">
+            <div
+              class="c-section-heading c-section-heading--center sec-projects__heading"
+            >
+              <h2 class="c-section-heading__title">
+                We build more projects <br />
+                successful
+              </h2>
+            </div>
+
+            <div class="sec-projects__grid">
+              <article class="c-project-card">
+                <div class="c-project-card__media"></div>
+                <div class="c-project-card__body">
+                  <h3 class="c-project-card__title">
+                    San Francisco, California
+                  </h3>
+                  <a href="#" class="c-project-card__link">
+                    See more <span>›</span>
+                  </a>
+                </div>
+              </article>
+
+              <article class="c-project-card">
+                <div class="c-project-card__media"></div>
+                <div class="c-project-card__body">
+                  <h3 class="c-project-card__title">Washington DC</h3>
+                  <a href="#" class="c-project-card__link">
+                    See more <span>›</span>
+                  </a>
+                </div>
+              </article>
+
+              <article class="c-project-card">
+                <div class="c-project-card__media"></div>
+                <div class="c-project-card__body">
+                  <h3 class="c-project-card__title">Chicago</h3>
+                  <a href="#" class="c-project-card__link">
+                    See more <span>›</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <form class="c-subscribe-form">
+              <div class="c-subscribe-form__input-wrap">
+                <img src="./assets/icons/email.svg" alt="Email" />
+                <input type="email" placeholder="Enter your email here" />
+              </div>
+              <button type="submit" class="c-btn c-subscribe-form__btn">
+                Subscribe
+              </button>
+            </form>
+          </section>
+
+          <!-- BLOG -->
+          <section class="sec-blog">
+            <div
+              class="c-section-heading c-section-heading--center sec-blog__heading"
+            >
+              <h2 class="c-section-heading__title">From our blog</h2>
+              <p class="c-section-heading__desc">
+                Find your suitable house here and stay safe and relaxe with
+                pleasure
+              </p>
+            </div>
+
+            <div class="sec-blog__grid c-blog-switch">
+              <input type="radio" name="blog-switch" id="blog-1" checked />
+              <input type="radio" name="blog-switch" id="blog-2" />
+              <input type="radio" name="blog-switch" id="blog-3" />
+
+              <label for="blog-1" class="c-blog-card">
+                <div class="c-blog-card__media"></div>
+                <div class="c-blog-card__body">
+                  <h3 class="c-blog-card__title">
+                    How to rent a home very easily?
+                  </h3>
+
+                  <div class="c-blog-card__category">
+                    <img src="./assets/icons/bookmark.svg" alt="Category" />
+                    <span>Rentals</span>
+                  </div>
+
+                  <p class="c-blog-card__desc">
+                    How to rent a home very easily in this pandemic situation.
+                    You can rent house through using our platform...
+                  </p>
+
+                  <div class="c-blog-card__meta">
+                    <span class="c-blog-card__meta-item">
+                      <img src="./assets/icons/calendar.svg" alt="Date" />
+                      3 years ago
+                    </span>
+                    <span class="c-blog-card__meta-item">
+                      <img src="./assets/icons/user.svg" alt="Author" />
+                      By Mike Hesson
+                    </span>
+                  </div>
+                </div>
+              </label>
+
+              <label for="blog-2" class="c-blog-card">
+                <div class="c-blog-card__media"></div>
+                <div class="c-blog-card__body">
+                  <h3 class="c-blog-card__title">
+                    How to rent a home very easily?
+                  </h3>
+
+                  <div class="c-blog-card__category">
+                    <img src="./assets/icons/bookmark.svg" alt="Category" />
+                    <span>Rentals</span>
+                  </div>
+
+                  <p class="c-blog-card__desc">
+                    How to rent a home very easily in this pandemic situation.
+                    You can rent house through using our platform...
+                  </p>
+
+                  <div class="c-blog-card__meta">
+                    <span class="c-blog-card__meta-item">
+                      <img src="./assets/icons/calendar.svg" alt="Date" />
+                      3 years ago
+                    </span>
+                    <span class="c-blog-card__meta-item">
+                      <img src="./assets/icons/user.svg" alt="Author" />
+                      By Mike Hesson
+                    </span>
+                  </div>
+                </div>
+              </label>
+
+              <label for="blog-3" class="c-blog-card">
+                <div class="c-blog-card__media"></div>
+                <div class="c-blog-card__body">
+                  <h3 class="c-blog-card__title">
+                    How to rent a home very easily?
+                  </h3>
+
+                  <div class="c-blog-card__category">
+                    <img src="./assets/icons/bookmark.svg" alt="Category" />
+                    <span>Rentals</span>
+                  </div>
+
+                  <p class="c-blog-card__desc">
+                    How to rent a home very easily in this pandemic situation.
+                    You can rent house through using our platform...
+                  </p>
+
+                  <div class="c-blog-card__meta">
+                    <span class="c-blog-card__meta-item">
+                      <img src="./assets/icons/calendar.svg" alt="Date" />
+                      3 years ago
+                    </span>
+                    <span class="c-blog-card__meta-item">
+                      <img src="./assets/icons/user.svg" alt="Author" />
+                      By Mike Hesson
+                    </span>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <div class="sec-blog__actions">
+              <a href="#" class="c-btn c-btn--outline sec-blog__btn"
+                >Read All</a
+              >
+            </div>
+          </section>
+
+          <!-- CONTACT -->
+          <section class="sec-contact">
+            <div class="sec-contact__heading">
+              <span class="sec-contact__subtitle">Contact with us</span>
+              <h2 class="sec-contact__title">Looking For To Buy A Property?</h2>
+            </div>
+
+            <div class="sec-contact__content l-split l-split--content">
+              <div class="sec-contact__left">
+                <p class="sec-contact__desc">
+                  Browse our property listing and find your best and suitable
+                  home or house for sale, rent and buying. It's so easy and
+                  fast.
+                </p>
+
+                <ul class="sec-contact__list">
+                  <li>Archit ecto beatae vitae dicta sunt</li>
+                  <li>Largest global RealEstate market</li>
+                  <li>Nor again is there anyone</li>
+                </ul>
+
+                <div class="sec-contact__decor">
+                  <div
+                    class="sec-contact__decor-shape sec-contact__decor-shape--small"
+                  ></div>
+                  <div
+                    class="sec-contact__decor-shape sec-contact__decor-shape--orange"
+                  ></div>
+                  <div
+                    class="sec-contact__decor-shape sec-contact__decor-shape--dot"
+                  ></div>
+                  <div
+                    class="sec-contact__decor-shape sec-contact__decor-shape--large"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="sec-contact__form-wrap">
+                <form class="c-contact-form">
+                  <h3 class="c-contact-form__title">Contact Us</h3>
+
+                  <div class="c-field">
+                    <label class="c-field__label">Name</label>
+                    <input
+                      class="c-field__input"
+                      type="text"
+                      placeholder="Enter your name"
+                    />
+                  </div>
+
+                  <div class="c-field">
+                    <label class="c-field__label">Email</label>
+                    <input
+                      class="c-field__input"
+                      type="email"
+                      placeholder="Enter your email"
+                    />
+                  </div>
+
+                  <div class="c-field">
+                    <label class="c-field__label">Message</label>
+                    <textarea
+                      class="c-field__textarea"
+                      placeholder="Enter your message"
+                    ></textarea>
+                  </div>
+
+                  <button type="submit" class="c-btn c-contact-form__btn">
+                    Send
+                  </button>
+                </form>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container container--main">
+        <div class="footer__main">
+          <div class="footer__col footer__col--info">
+            <a href="#" class="footer__logo">
+              <img
+                src="./assets/icons/home.svg"
+                alt="Home Icon"
+                class="footer__logo-img"
+              />
+              <span class="footer__logo-text footer__logo-text--white"
+                >Reanty<span class="footer__logo-dot">.</span></span
+              >
+            </a>
+            <p class="footer__text">
+              With over 1 million homes for sale available on the website.
+            </p>
+
+            <!-- 3 nút MXH -->
+            <div class="footer__socials">
+              <a href="#" class="footer__social-box"
+                ><img src="./assets/icons/linkedin.svg" alt="LinkedIn"
+              /></a>
+              <!-- Nếu icon FB gốc khó đổi màu, bạn có thể thay bằng thẻ span chữ f như dưới đây -->
+              <a href="#" class="footer__social-box footer__social-box--fb"
+                ><span class="footer__fb-text">f</span></a
+              >
+              <a href="#" class="footer__social-box"
+                ><img src="./assets/icons/twitter.svg" alt="Twitter"
+              /></a>
+            </div>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">Company</h4>
+            <ul class="footer__links">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Mobile</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">How we work?</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">Contact</h4>
+            <ul class="footer__links">
+              <li><a href="#">Help/FAQ</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Affiliates</a></li>
+              <li><a href="#">Propert owners</a></li>
+              <li><a href="#">Partners</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">More</h4>
+            <ul class="footer__links">
+              <li><a href="#">Land fees</a></li>
+              <li><a href="#">Property</a></li>
+              <li><a href="#">Law tips</a></li>
+              <li><a href="#">Nadges</a></li>
+              <li><a href="#">Privacy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col footer__col--newsletter">
+            <h4 class="footer__title">Head Office</h4>
+            <p class="footer__office-detail">
+              Xilliams Corner Wine © 2017. 1112 A Market St # Ste B22,
+              Charlottesville, CA 45565
+            </p>
+
+            <h4 class="footer__title footer__title--sub">News letter</h4>
+            <form class="footer__newsletter-form">
+              <input
+                type="email"
+                placeholder="Enter your email address"
+                class="footer__input"
+                required
+              />
+              <button type="submit" class="footer__submit-btn">
+                <img src="./assets/icons/email.svg" alt="Send" />
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__contacts">
+            <a href="mailto:email@gmail.com" class="footer__contact-link"
+              >email@gmail.com</a
+            >
+            <a href="tel:1234567890" class="footer__contact-link"
+              >(123) 456-7890</a
+            >
+          </div>
+          <p class="footer__copyright">
+            © 2021 Aeyman Megha All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
